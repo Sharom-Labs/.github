@@ -4,9 +4,9 @@ Mathematical software you can check.
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="verin.png" width="128" alt="Verin logo"><br><b>Verin</b></td>
-<td align="center" width="33%"><img src="bela.png" width="128" alt="Bela logo"><br><b>Bela</b></td>
-<td align="center" width="33%"><img src="angreal.png" width="128" alt="Angreal logo"><br><b>Angreal</b></td>
+<td align="center" width="33%"><img src="verin.png" width="200" alt="Verin logo"><br><b>Verin</b></td>
+<td align="center" width="33%"><img src="bela.png" width="200" alt="Bela logo"><br><b>Bela</b></td>
+<td align="center" width="33%"><img src="angreal.png" width="200" alt="Angreal logo"><br><b>Angreal</b></td>
 </tr>
 <tr>
 <td valign="top">A computer algebra system designed for formal verification: its answers come with certificates that Lean can check.</td>
